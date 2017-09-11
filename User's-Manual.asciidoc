@@ -21,19 +21,19 @@ How to use.
 6. Click the [Simulation Button] in the bottom.
 * **Setup the data**
   * Rate Constant k / cms-1: 
-    * Default -> 0.1
+        * Default -> 0.1
   * Concentration of Redox Spieces c / mM
-    * Default -> 1.0
+        * Default -> 1.0
   * Diffusion Constant D / cm2s-1
-    * Default -> 1.0E-5
+        * Default -> 1.0E-5
   * Scan Rate v / mVs-1
-    * Default -> 80
+        * Default -> 80
   * Upper Potential Vu / mV ( > 200 mV )
-    * Default -> 400.0
+        * Default -> 400.0
   * Lower Potential Vl / mV
-    * Default -> -400.0
+        * Default -> -400.0
   * Cycle Number ( 1 - 3 )
-    * Default -> 1
+        * Default -> 1
   * Click the button [Play Simulation Button]
 7. Waiting for the process to simulated the data 
 8. Compare and analyze the chart.
