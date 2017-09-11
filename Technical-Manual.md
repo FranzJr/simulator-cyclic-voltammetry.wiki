@@ -1,4 +1,4 @@
-**USE IT (Just to learn abour the simulations of cyclic voltammetry)**
+# **USE IT (Just to learn about the simulation of cyclic voltammetry)**
 
 0. Tools you need.
 * Java 1.8 install in your computer
@@ -14,8 +14,9 @@
 INFO 9201 --- [main] co.edu.unal.voltammetry.Application : Started Application in 2.501 seconds (JVM running for 2.89)
 
 5. Go to http://localhost:8080/ and go to [https://github.com/FranzJr/simulator-cyclic-voltammetry/wiki/User's-Manual](user's manual).
+![](https://github.com/FranzJr/simulator-cyclic-voltammetry/blob/master/images/9.png)
 
-**WORK ON IT (Code and improve the project)**
+# **WORK ON IT (Code and improve the project)**
 
 1. Abstract
 This project allow the deploy in the localhost with Spring Boot, so can deploy without access to interne.
@@ -34,18 +35,18 @@ The process of instalation of the next tools please check in the vendors of them
 
 4. Open CMD or Terminal or Console depends of your operative system (Windows, Mac or Linux respectively)
 
-#Clean
-mvn clean install
+  * ## Clean (For this step you required internet)
+    * mvn clean install
 
-# Build && Run
-mvn package && java -jar target/voltammetry-1.0.0.jar
+  * ## Build && Run
+    * mvn package && java -jar target/voltammetry-1.0.0.jar
 
-# Just run
-java -jar target/voltammetry-1.0.0.jar
+  * ## Just run
+    * java -jar target/voltammetry-1.0.0.jar
 
 5. Go to http://localhost:8080/ and go to [https://github.com/FranzJr/simulator-cyclic-voltammetry/wiki/User's-Manual](user's manual).
 
-**ARCHITECTURE & DESIGN** (Continue of WORK ON IT)
+# **ARCHITECTURE & DESIGN** (Continue of WORK ON IT)
 
 1. FrontEnd
 
@@ -56,11 +57,11 @@ java -jar target/voltammetry-1.0.0.jar
     * simulator.css
     * slick.css
   * img
-    * loading.gif
-    * progress.png
-  * index.html
-  * js
-    * actions
+    * loading.gif (Source: https://giphy.com/gifs/transparent-cute-5wJ8ZN7or1N1m)
+    * progress.png (Source: http://sv-coding.ru/ by Sergey Vrenev Page: https://www.iconfinder.com/iconsets/pictograms-vol-2-3)
+  * index.html (Home and unique page)
+  * js (JavaScript Code)
+    * actions (Code Project - feel free to improve)
       * buttons.js
       * fitting.js
       * log.js
@@ -69,7 +70,7 @@ java -jar target/voltammetry-1.0.0.jar
       * simulator.js
     * bootstrap.min.js
     * gmap.js
-    * highcharts
+    * highcharts (Source of plot charts JS)
       * exporting.js
       * highcharts.js
     * jquery.min.js
@@ -82,3 +83,23 @@ java -jar target/voltammetry-1.0.0.jar
     * sweetalert.js
 * templates
   * test.html
+
+This project is build just one page and all the actions are execute in the same page.
+
+2. BackEnd
+
+* Go to the package src/main/java/co/edu/unal there you can get all the resource for the frontend develop
+
+* voltammetry (Java Code)
+  * Application.java (Run installer of SpringBoot)
+  * controller (Controller with the access from frontend to backend : rest services SpringMVC)
+    * VoltammetryController.java
+  * dto (Data Trasnfer Objects to communicate the layers)
+    * InputSimulationDto.java
+    * ResponseDto.java
+  * fitting (Sourcer of fitting java code)
+    * MiCanvas.java
+    * PolinomioRegresion.java
+    * RegresionApplet2.java
+  * simulator (Source of simulation java code)
+    * Simulation.java
