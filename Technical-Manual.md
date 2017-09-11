@@ -53,32 +53,32 @@ java -jar target/voltammetry-1.0.0.jar
 * static
   * css
     * bootstrap.min.css
-* * * simulator.css
-* * * slick.css
-* * img
-* * * loading.gif
-* * * progress.png
-* * index.html
-* * js
-* * * * actions
-* * * * buttons.js
-* * * * fitting.js
-* * * * log.js
-* * * * plot.js
-* * * * reader.js
-* * * * simulator.js
-* * * bootstrap.min.js
-* * * gmap.js
-* * * highcharts
-* * * * exporting.js
-* * * * highcharts.js
-* * * jquery.min.js
-* * * main.js
-* * * simulator.js
-* * * slick.min.js
-* * * tether.min.js
-* * notifications
-* * * sweetalert.css
-* * * sweetalert.js
+    * simulator.css
+    * slick.css
+  * img
+    * loading.gif
+    * progress.png
+  * index.html
+  * js
+    * actions
+      * buttons.js
+      * fitting.js
+      * log.js
+      * plot.js
+      * reader.js
+      * simulator.js
+    * bootstrap.min.js
+    * gmap.js
+    * highcharts
+      * exporting.js
+      * highcharts.js
+    * jquery.min.js
+    * main.js
+    * simulator.js
+    * slick.min.js
+    * tether.min.js
+  * notifications
+    * sweetalert.css
+    * sweetalert.js
 * templates
-* * test.html
+  * test.html
