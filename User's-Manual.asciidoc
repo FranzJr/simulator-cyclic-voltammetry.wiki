@@ -2,7 +2,7 @@ How to use.
 
 0. Make some experiments in the lab, then you get some file with the data you get from the experiments.
 1. Execute the jar and go to http://localhost:8080/ 
-2. Click on the button [Load File].
+2. Click on the button [Load File].image::https://github.com/FranzJr/simulator-cyclic-voltammetry/blob/master/images/2.png[d]
 * **Setup the file**
   * Point Separator: Separator to split the [x,y]
     ** Validation -> Allow one character 
