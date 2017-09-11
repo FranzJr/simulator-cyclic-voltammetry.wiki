@@ -51,8 +51,8 @@ java -jar target/voltammetry-1.0.0.jar
 
 * Go to package src/main/resources there you can get all the resource for the frontend develop
 * static
-* * css
-* * * bootstrap.min.css
+  * css
+    * bootstrap.min.css
 * * * simulator.css
 * * * slick.css
 * * img
